@@ -1,6 +1,7 @@
 <script lang="ts">
 	import '../app.css';
 	import favicon from '$lib/assets/favicon.png';
+	import OfflineNotice from '$lib/comps/widgets/OfflineNotice.svelte';
 
 	let { children } = $props();
 </script>
@@ -46,3 +47,5 @@
 <main class="min-h-screen bg-gray-50">
 	{@render children?.()}
 </main>
+
+<OfflineNotice />
